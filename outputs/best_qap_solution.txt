@@ -1,0 +1,7 @@
+Best QAP Solution
+===============
+Solution: 6,5,3,0,1,11,4,14,2,8,10,13,7,9,12
+Fitness: 234545.00
+Run ID: 213
+Parameters: Pop=120, Mut=0.1, Seed=2
+Stopping Criterion: max_gen_1

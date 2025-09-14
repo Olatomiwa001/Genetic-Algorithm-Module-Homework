@@ -1,0 +1,7 @@
+Best Ackley Solution
+==================
+Solution: [0.000000, -0.000000]
+Fitness: 4.440892e-16
+Run ID: 9
+Parameters: Pop=60, Mut=0.01, Seed=0
+Stopping Criterion: max_gen_1
